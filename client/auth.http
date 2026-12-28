@@ -1,0 +1,18 @@
+### 创建账号
+POST {{localHost}}/auth/account
+Content-Type: application/json
+
+{
+  "name": "root",
+  "remark": "管理员",
+  "is_allowed": true
+}
+
+### 验证
+POST {{localHost}}/auth/check
+Content-Type: application/json
+
+{
+  "name": "root",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJJRCI6MSwiTmFtZSI6InJvb3QiLCJpc3MiOiJxdmJpbGFtIn0.C57BoJG_yrJIkQhh21d9PRGhap2wuE4Fn_xMZssp5Cw"
+}
