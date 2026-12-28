@@ -2,3 +2,5 @@
 config.yaml
 *.log
 config.yaml.*
+!config.yaml.tmp
+exe/config.yaml

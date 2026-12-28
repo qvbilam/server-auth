@@ -1,0 +1,15 @@
+url: "https://api.yalaxingqiu.com"
+name: "server-auth"
+port: "8000"
+prefix: ""
+product: false
+db:
+  host: "rm-2zes7w1s23c69gag2to.mysql.cn-beijing.rds.aliyuncs.com"
+  port: 3306
+  user: "root"
+  password: "Kenan123!@#qwe"
+  database:
+    main: "auth"
+jwt:
+  key: "Ep<4Iy#2Im~4Ab^8Px;6Oj.5Hi^8Yh)6"
+  issuer: "qvbilam"
